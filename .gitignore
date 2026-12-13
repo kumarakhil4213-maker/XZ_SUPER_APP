@@ -1,0 +1,90 @@
+# Environment and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+XZ_BACKUPS/
+**/backups/
+
+# Credentials and signing keys
+*.jks
+*.keystore
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Dependencies and generated files
+node_modules/
+**/node_modules/
+.gradle/
+**/.gradle/
+build/
+**/build/
+dist/
+**/dist/
+*.log
+
+# Local development
+.DS_Store
+.idea/
+.vscode/
+
+# Old environment templates
+**/.env.*.before_*
+**/.env.before_*
+
+# Generated Capacitor configuration
+customer-app/android/app/src/main/res/xml/config.xml
+
+# Test logs
+**/*test*.log
+**/server.log
+**/production_test.log
+
+# Security test candidates and temporary test artifacts
+backend/security_test/
+
+# Android AAPT test output
+customer-app/android/aapt37-test.txt
+
+# Database backup and snapshot files
+*.db.*
+*.sqlite.*
+*.sqlite3.*
+
+# Old Android configuration snapshots
+customer-app/android/app/build.gradle.before_target_fix
+
+# Historical source and configuration backups
+**/*.before_*
+**/*.backup
+**/*.backup*
+
+# Additional recovery and backup artifacts
+backend/main.py.recovery_before_validation
+backend/.employee_management_backup_path
+
+# Backend inspection and temporary audit reports
+backend/*inspection*.txt
+backend/*audit*.txt
+
+# Historical pre-patch snapshots
+backend/*.pre_*
+
+# Temporary patch scripts and maintenance utilities
+backend/patch_*.py
+backend/xz_leave_schema_parity.py
+customer-app/android/
+customer-app/src/**/*.before_*
+customer-app/*.before_*
