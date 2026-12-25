@@ -1,0 +1,77 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Historical source backups
+src/*.before-*
+src/*.before_*
+src/*.backup*
+src/*_backup
+src/*.bak
+
+# Temporary audit reports and source inspection files
+photo_*.txt
+profile_*_audit.txt
+profile_*_function_audit.txt
+address_inspection.txt
+customer_storage_report.txt
+App_source_copy.txt
+
+# Temporary maintenance and patch scripts
+*_patch.py
+repair_saved_address_types.py
+smart_navigation_patch.py
+fix_navigation.py
+fix_back_navigation.py
+improve_account_photo.py
+inspect_addresses.py
+
+# Historical backups using hyphenated backup suffix
+src/*-backup*
+src/*_backup*
+
+# XZ temporary audit and build artifacts
+/android/aapt37-test.txt
+/android/build-error*.txt
+/edit_profile_audit.txt
+/profile_*_audit.txt
+/profile_*_function_audit.txt
+/address_inspection.txt
+/customer_storage_report.txt
+/App_source_copy.txt
+
+# Temporary maintenance scripts
+/patch_saved_addresses.py
+/repair_saved_address_types.py
+/smart_navigation_patch.py
+/fix_navigation.py
+/fix_back_navigation.py
+/improve_account_photo.py
+/inspect_addresses.py
+/*_patch.py
+
+# Accidental terminal paste artifacts
+/.account-action.back-button
+/.account-action:first-child
+/customer-app@0.0.0

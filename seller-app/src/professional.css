@@ -1,0 +1,276 @@
+/* XZ Seller Partner - Professional Design Layer */
+/* Original application logic and existing CSS remain untouched. */
+
+:root {
+  --xz-bg: #fffaf4;
+  --xz-surface: #ffffff;
+  --xz-orange: #f47721;
+  --xz-orange-dark: #df6415;
+  --xz-green: #26965d;
+  --xz-ink: #202522;
+  --xz-muted: #777d79;
+  --xz-border: #eee6dc;
+  --xz-shadow: 0 5px 22px rgba(45, 35, 20, .065);
+  --xz-radius: 18px;
+}
+
+html {
+  background: var(--xz-bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--xz-ink);
+  background: var(--xz-bg);
+  font-family: Inter, "Roboto", "Noto Sans", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  background: var(--xz-bg);
+}
+
+#root * {
+  box-sizing: border-box;
+}
+
+#root button,
+#root input,
+#root select,
+#root textarea {
+  font: inherit;
+}
+
+#root button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background .18s ease, border-color .18s ease,
+              box-shadow .18s ease, transform .18s ease;
+}
+
+#root button:focus-visible,
+#root input:focus-visible,
+#root select:focus-visible,
+#root textarea:focus-visible {
+  outline: 3px solid rgba(244, 119, 33, .24);
+  outline-offset: 2px;
+}
+
+#root h1,
+#root h2,
+#root h3,
+#root h4 {
+  color: var(--xz-ink);
+  font-weight: 750;
+  letter-spacing: -.35px;
+}
+
+#root p {
+  line-height: 1.55;
+}
+
+#root .muted {
+  color: var(--xz-muted);
+}
+
+/* Main content panels and cards */
+#root .panel {
+  background: var(--xz-surface);
+  border: 1px solid var(--xz-border);
+  border-radius: var(--xz-radius);
+  padding: 18px;
+  margin: 12px 0;
+  box-shadow: var(--xz-shadow);
+}
+
+#root .panel h2,
+#root .panel h3 {
+  margin-top: 0;
+}
+
+#root img {
+  max-width: 100%;
+}
+
+#root input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#root select,
+#root textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  color: var(--xz-ink);
+  background: #fff;
+  border: 1px solid var(--xz-border);
+  border-radius: 12px;
+}
+
+#root input:focus,
+#root select:focus,
+#root textarea:focus {
+  border-color: var(--xz-orange);
+  outline: none;
+}
+
+#root label {
+  color: var(--xz-ink);
+  font-weight: 600;
+}
+
+/* Buttons */
+#root button {
+  min-height: 42px;
+  border-radius: 12px;
+}
+
+#root button:not(.secondary):not(.selected) {
+  /* Keep existing button colors unless a primary class is present. */
+}
+
+#root button.primary,
+#root .primary,
+#root button[type="submit"] {
+  color: #fff;
+  background: var(--xz-orange);
+  border: 1px solid var(--xz-orange);
+  font-weight: 700;
+  padding: 11px 17px;
+  box-shadow: 0 4px 12px rgba(244, 119, 33, .16);
+}
+
+#root button.primary:hover,
+#root button[type="submit"]:hover {
+  background: var(--xz-orange-dark);
+}
+
+#root button.secondary,
+#root .secondary {
+  color: var(--xz-ink);
+  background: #fff;
+  border: 1px solid var(--xz-border);
+  padding: 10px 15px;
+  font-weight: 650;
+}
+
+/* Navigation */
+#root .nav {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 5px;
+  padding: 9px 8px max(9px, env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, .97);
+  border-top: 1px solid var(--xz-border);
+  box-shadow: 0 -5px 22px rgba(30, 25, 15, .045);
+}
+
+#root .nav button {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 52px;
+  padding: 6px 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #777d79;
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: normal;
+}
+
+#root .nav button span {
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+#root .nav button.selected {
+  color: var(--xz-orange-dark);
+  background: #fff1e5;
+  font-weight: 750;
+}
+
+/* Feedback messages */
+#root .notice {
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+#root .notice.error {
+  color: #a92c27;
+  background: #fff0ee;
+  border: 1px solid #f4d0cc;
+}
+
+#root .notice.success {
+  color: #176d43;
+  background: #eaf7ef;
+  border: 1px solid #c9e9d5;
+}
+
+/* Images and product presentation */
+#root .panel img {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+#root button:active {
+  transform: scale(.98);
+}
+
+#root button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Tablet and desktop */
+@media (min-width: 700px) {
+  #root .panel {
+    padding: 22px;
+    margin: 16px 0;
+  }
+
+  #root .nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  #root .nav button {
+    flex: 0 1 130px;
+    flex-direction: row;
+    gap: 8px;
+    min-height: 48px;
+    font-size: 13px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  #root .panel {
+    padding: 14px;
+    border-radius: 15px;
+  }
+
+  #root .nav button {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #root *,
+  #root *::before,
+  #root *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
